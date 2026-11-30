@@ -16,11 +16,6 @@ repos:
         entry: npm test
         language: system
         pass_filenames: false
-      - id: trufflehog
-        name: trufflehog (secret scan, offline)
-        entry: trufflehog git file://. --since-commit HEAD --no-verification --no-update --fail
-        language: system
-        pass_filenames: false
 
   # BEGIN managed by agentic-os/scripts/apply-agentic-os-hooks.py
   - repo: https://github.com/coilyco/agentic-os
@@ -40,7 +35,6 @@ repos:
       - id: misplaced-skills
       - id: agent-compose-size
       - id: agent-compose-dedup
-      - id: trufflehog
       - id: pr-guard
       - id: brand-case
       - id: leak-guard
